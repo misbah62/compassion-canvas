@@ -1,0 +1,56 @@
+import { useState } from "react";
+import { Menu, X, Heart } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+const navLinks = [
+  { label: "About", href: "#who-we-are" },
+  { label: "Mission", href: "#mission" },
+  { label: "What We Do", href: "#what-we-do" },
+  { label: "Impact", href: "#impact" },
+  { label: "Team", href: "#team" },
+];
+
+const Navbar = () => {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
+      <div className="container flex items-center justify-between h-16">
+        <a href="#" className="flex items-center gap-2 font-display text-xl font-bold text-primary">
+          <Heart className="w-6 h-6 fill-accent text-accent" />
+          HopeWell
+        </a>
+
+        <div className="hidden md:flex items-center gap-8">
+          {navLinks.map((l) => (
+            <a key={l.href} href={l.href} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
+              {l.label}
+            </a>
+          ))}
+          <Button asChild size="sm">
+            <a href="#cta">Donate Now</a>
+          </Button>
+        </div>
+
+        <button className="md:hidden text-foreground" onClick={() => setOpen(!open)}>
+          {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+        </button>
+      </div>
+
+      {open && (
+        <div className="md:hidden bg-background border-b border-border px-6 pb-4 space-y-3">
+          {navLinks.map((l) => (
+            <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">
+              {l.label}
+            </a>
+          ))}
+          <Button asChild size="sm" className="w-full">
+            <a href="#cta" onClick={() => setOpen(false)}>Donate Now</a>
+          </Button>
+        </div>
+      )}
+    </nav>
+  );
+};
+
+export default Navbar;
