@@ -5,7 +5,7 @@ import heroImg from "@/assets/hero-community.jpg";
 const HeroSection = () => (
   <section className="relative min-h-[90vh] flex items-center overflow-hidden">
     <div className="absolute inset-0">
-      <img src={heroImg} alt="Community volunteers coming together" width={1920} height={1080} className="w-full h-full object-cover" />
+      <img src={heroImg} alt="BLACD community empowerment work in Upper Egypt" width={1920} height={1080} className="w-full h-full object-cover" />
       <div className="absolute inset-0 bg-gradient-to-r from-primary/85 via-primary/60 to-primary/30" />
     </div>
 
@@ -17,13 +17,13 @@ const HeroSection = () => (
         className="max-w-2xl space-y-6"
       >
         <span className="inline-block text-accent font-semibold text-sm tracking-widest uppercase">
-          Building Hope, Changing Lives
+          Empowering Marginalized Communities Since 1995
         </span>
         <h1 className="text-4xl md:text-6xl font-bold text-primary-foreground leading-tight text-balance">
-          Together, We Can Make a Difference
+          Rights, Dignity & Development for All
         </h1>
         <p className="text-lg md:text-xl text-primary-foreground/85 max-w-lg">
-          HopeWell Foundation is dedicated to uplifting communities, empowering families, and creating lasting change for those who need it most.
+          BLACD is a civic, human, not-for-profit organization based in Minia Governorate, Egypt — working to empower the poorest and most marginalized people to enjoy their rights and positively participate in shaping their own lives.
         </p>
         <div className="flex flex-wrap gap-4 pt-2">
           <Button size="lg" variant="default" className="bg-accent text-accent-foreground hover:bg-accent/90 font-semibold text-base px-8" asChild>

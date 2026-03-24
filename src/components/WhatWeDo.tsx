@@ -1,13 +1,12 @@
 import { motion } from "framer-motion";
-import { Heart, BookOpen, Apple, Stethoscope, Users, ShieldCheck } from "lucide-react";
+import { Scale, BookOpen, Home, Briefcase, Stethoscope } from "lucide-react";
 
 const services = [
-  { icon: Heart, title: "Community Support", desc: "Providing holistic support to families and individuals facing hardship through counseling, resources, and advocacy." },
-  { icon: BookOpen, title: "Education Programs", desc: "Offering scholarships, tutoring, and school supplies to children who deserve a bright academic future." },
-  { icon: Apple, title: "Food Security", desc: "Running food banks, meal programs, and nutrition workshops to fight hunger in underserved areas." },
-  { icon: Stethoscope, title: "Healthcare Access", desc: "Connecting families with affordable healthcare, wellness check-ups, and mental health services." },
-  { icon: Users, title: "Women Empowerment", desc: "Equipping women with skills training, microloans, and mentorship to build independent livelihoods." },
-  { icon: ShieldCheck, title: "Emergency Relief", desc: "Responding swiftly to disasters and crises with shelter, supplies, and long-term recovery assistance." },
+  { icon: Scale, title: "Democracy & Human Rights", desc: "Promoting citizenship, human rights awareness, tolerance, and community participation. Building capacity of local popular councils and advocating for marginalized people's rights in policies and legislation." },
+  { icon: BookOpen, title: "Education", desc: "Improving the educational level of children by sending dropped-out children back to school, providing first-time school access, and running literacy programs for women across targeted communities." },
+  { icon: Home, title: "Housing", desc: "Helping 5,000 families access affordable, decent housing. Improving housing conditions through appropriate technologies and better use of natural resources in targeted communities." },
+  { icon: Briefcase, title: "Economic Empowerment", desc: "Creating opportunities for marginalized youth, women, and workers to improve their economic status. Supporting fishermen, quarry laborers, small farmers, and women with skills and resources." },
+  { icon: Stethoscope, title: "Health", desc: "Working to improve healthcare access for the poorest communities, protecting women and children from violence, and connecting families with essential health services in Upper Egypt." },
 ];
 
 const WhatWeDo = () => (
@@ -20,8 +19,8 @@ const WhatWeDo = () => (
         className="text-center space-y-4 max-w-2xl mx-auto"
       >
         <span className="text-accent font-semibold text-sm tracking-widest uppercase">What We Do</span>
-        <h2 className="text-3xl md:text-4xl font-bold text-foreground">Our Core Programs</h2>
-        <p className="text-muted-foreground text-lg">We run impactful programs across education, health, and community welfare to create lasting change.</p>
+        <h2 className="text-3xl md:text-4xl font-bold text-foreground">Five Areas of Development</h2>
+        <p className="text-muted-foreground text-lg">We work across five major areas to create lasting, rights-based change in Egypt's most marginalized communities.</p>
       </motion.div>
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">

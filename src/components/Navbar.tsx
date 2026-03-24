@@ -4,10 +4,11 @@ import { Button } from "@/components/ui/button";
 
 const navLinks = [
   { label: "About", href: "#who-we-are" },
-  { label: "Mission", href: "#mission" },
+  { label: "Mission & Vision", href: "#mission" },
   { label: "What We Do", href: "#what-we-do" },
   { label: "Impact", href: "#impact" },
-  { label: "Team", href: "#team" },
+  { label: "Values", href: "#values" },
+  { label: "Strategy", href: "#strategy" },
 ];
 
 const Navbar = () => {
@@ -18,7 +19,7 @@ const Navbar = () => {
       <div className="container flex items-center justify-between h-16">
         <a href="#" className="flex items-center gap-2 font-display text-xl font-bold text-primary">
           <Heart className="w-6 h-6 fill-accent text-accent" />
-          HopeWell
+          BLACD
         </a>
 
         <div className="hidden md:flex items-center gap-8">
@@ -28,7 +29,7 @@ const Navbar = () => {
             </a>
           ))}
           <Button asChild size="sm">
-            <a href="#cta">Donate Now</a>
+            <a href="#cta">Get Involved</a>
           </Button>
         </div>
 
@@ -45,7 +46,7 @@ const Navbar = () => {
             </a>
           ))}
           <Button asChild size="sm" className="w-full">
-            <a href="#cta" onClick={() => setOpen(false)}>Donate Now</a>
+            <a href="#cta" onClick={() => setOpen(false)}>Get Involved</a>
           </Button>
         </div>
       )}

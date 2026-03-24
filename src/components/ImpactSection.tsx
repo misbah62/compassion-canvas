@@ -2,10 +2,12 @@ import { motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
 const stats = [
-  { value: 12500, label: "Families Helped", suffix: "+" },
-  { value: 3200, label: "Active Volunteers", suffix: "+" },
-  { value: 85, label: "Communities Reached", suffix: "" },
-  { value: 150, label: "Projects Completed", suffix: "+" },
+  { value: 12000, label: "Families to Improve Their Lives", suffix: "+" },
+  { value: 30000, label: "Marginalized People Organized", suffix: "+" },
+  { value: 50, label: "Target Communities", suffix: "" },
+  { value: 20000, label: "Women Empowered", suffix: "+" },
+  { value: 5000, label: "Children Supported", suffix: "+" },
+  { value: 100, label: "Civic Institutions Improved", suffix: "+" },
 ];
 
 const Counter = ({ target, suffix }: { target: number; suffix: string }) => {
@@ -37,7 +39,7 @@ const Counter = ({ target, suffix }: { target: number; suffix: string }) => {
   }, [target]);
 
   return (
-    <div ref={ref} className="text-4xl md:text-5xl font-bold text-primary-foreground font-display">
+    <div ref={ref} className="text-3xl md:text-4xl font-bold text-primary-foreground font-display">
       {count.toLocaleString()}{suffix}
     </div>
   );
@@ -52,12 +54,12 @@ const ImpactSection = () => (
         viewport={{ once: true }}
         className="text-center space-y-4 max-w-2xl mx-auto"
       >
-        <span className="text-accent font-semibold text-sm tracking-widest uppercase">Our Impact</span>
-        <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground">Numbers That Tell Our Story</h2>
-        <p className="text-primary-foreground/75 text-lg">Every number represents a life touched, a community strengthened, and a future brightened.</p>
+        <span className="text-accent font-semibold text-sm tracking-widest uppercase">Our Impact & Goals</span>
+        <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground">Strategic Goals That Drive Change</h2>
+        <p className="text-primary-foreground/75 text-lg">Every number represents our commitment to empowering the poorest communities in Upper Egypt.</p>
       </motion.div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {stats.map((s, i) => (
           <motion.div
             key={s.label}
@@ -68,7 +70,7 @@ const ImpactSection = () => (
             className="text-center space-y-2"
           >
             <Counter target={s.value} suffix={s.suffix} />
-            <p className="text-primary-foreground/70 font-medium">{s.label}</p>
+            <p className="text-primary-foreground/70 font-medium text-sm">{s.label}</p>
           </motion.div>
         ))}
       </div>
