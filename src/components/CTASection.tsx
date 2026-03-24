@@ -13,10 +13,10 @@ const CTASection = () => (
         className="max-w-3xl mx-auto text-center space-y-8"
       >
         <h2 className="text-3xl md:text-5xl font-bold text-primary-foreground">
-          Be the Change Someone Needs Today
+          Stand With the Marginalized. Build a Better Egypt.
         </h2>
         <p className="text-primary-foreground/80 text-lg max-w-xl mx-auto">
-          Whether you donate, volunteer, or spread the word — every action matters. Join our family of changemakers and help us build a brighter tomorrow.
+          Whether you donate, volunteer, or partner with us — your support directly empowers quarry laborers, fishermen, small farmers, women, and children across Upper Egypt to claim their rights and transform their communities.
         </p>
 
         <div className="flex flex-wrap justify-center gap-4 pt-2">

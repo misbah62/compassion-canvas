@@ -5,8 +5,7 @@ import MissionVision from "@/components/MissionVision";
 import WhatWeDo from "@/components/WhatWeDo";
 import ImpactSection from "@/components/ImpactSection";
 import ValuesSection from "@/components/ValuesSection";
-import TeamSection from "@/components/TeamSection";
-import WhySupportUs from "@/components/WhySupportUs";
+import StrategySection from "@/components/StrategySection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 
@@ -19,8 +18,7 @@ const Index = () => (
     <WhatWeDo />
     <ImpactSection />
     <ValuesSection />
-    <TeamSection />
-    <WhySupportUs />
+    <StrategySection />
     <CTASection />
     <Footer />
   </div>
