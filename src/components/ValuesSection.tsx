@@ -25,21 +25,26 @@ const ValuesSection = () => (
         <h2 className="text-3xl md:text-4xl font-bold text-foreground">What We Believe & Are Committed To</h2>
       </motion.div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {/* Two-column alternating layout */}
+      <div className="space-y-6 max-w-4xl mx-auto">
         {values.map((v, i) => (
           <motion.div
             key={v.title}
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0, x: i % 2 === 0 ? -30 : 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: i * 0.07 }}
-            className="flex flex-col gap-3 p-6 bg-background rounded-xl"
+            transition={{ duration: 0.5, delay: i * 0.06 }}
+            className={`flex items-start gap-5 p-5 rounded-2xl border border-border/50 bg-background/60 backdrop-blur-sm ${
+              i % 2 === 0 ? "mr-0 md:mr-16" : "ml-0 md:ml-16"
+            }`}
           >
-            <div className="w-10 h-10 rounded-lg bg-accent/15 flex items-center justify-center shrink-0">
+            <div className="w-12 h-12 rounded-full bg-accent/10 border-2 border-accent/30 flex items-center justify-center shrink-0">
               <v.icon className="w-5 h-5 text-accent" />
             </div>
-            <h3 className="font-bold text-foreground text-lg">{v.title}</h3>
-            <p className="text-muted-foreground text-sm">{v.desc}</p>
+            <div className="space-y-1">
+              <h3 className="font-bold text-foreground">{v.title}</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">{v.desc}</p>
+            </div>
           </motion.div>
         ))}
       </div>
