@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { Menu, X, Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -9,6 +10,7 @@ const navLinks = [
   { label: "Impact", href: "#impact" },
   { label: "Values", href: "#values" },
   { label: "Strategy", href: "#strategy" },
+  { label: "Awards", href: "/awards" },
 ];
 
 const Navbar = () => {
@@ -23,11 +25,17 @@ const Navbar = () => {
         </a>
 
         <div className="hidden md:flex items-center gap-8">
-          {navLinks.map((l) => (
-            <a key={l.href} href={l.href} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
-              {l.label}
-            </a>
-          ))}
+          {navLinks.map((l) =>
+            l.href.startsWith("/") ? (
+              <Link key={l.href} to={l.href} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
+                {l.label}
+              </Link>
+            ) : (
+              <a key={l.href} href={l.href} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
+                {l.label}
+              </a>
+            )
+          )}
           <Button asChild size="sm">
             <a href="#cta">Get Involved</a>
           </Button>
@@ -40,11 +48,17 @@ const Navbar = () => {
 
       {open && (
         <div className="md:hidden bg-background border-b border-border px-6 pb-4 space-y-3">
-          {navLinks.map((l) => (
-            <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">
-              {l.label}
-            </a>
-          ))}
+          {navLinks.map((l) =>
+            l.href.startsWith("/") ? (
+              <Link key={l.href} to={l.href} onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">
+                {l.label}
+              </Link>
+            ) : (
+              <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">
+                {l.label}
+              </a>
+            )
+          )}
           <Button asChild size="sm" className="w-full">
             <a href="#cta" onClick={() => setOpen(false)}>Get Involved</a>
           </Button>
