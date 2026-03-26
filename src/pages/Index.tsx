@@ -20,6 +20,7 @@ const Index = () => (
     <ImpactSection />
     <ValuesSection />
     <StrategySection />
+    <StrategicGoalsSection />
     <CTASection />
     <Footer />
   </div>
