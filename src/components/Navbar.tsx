@@ -9,6 +9,7 @@ const navLinks = [
   { label: "Impact", href: "#impact" },
   { label: "Values", href: "#values" },
   { label: "Strategy", href: "#strategy" },
+  { label: "Awards", href: "/awards" },
 ];
 
 const Navbar = () => {
