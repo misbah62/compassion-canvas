@@ -48,11 +48,17 @@ const Navbar = () => {
 
       {open && (
         <div className="md:hidden bg-background border-b border-border px-6 pb-4 space-y-3">
-          {navLinks.map((l) => (
-            <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">
-              {l.label}
-            </a>
-          ))}
+          {navLinks.map((l) =>
+            l.href.startsWith("/") ? (
+              <Link key={l.href} to={l.href} onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">
+                {l.label}
+              </Link>
+            ) : (
+              <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">
+                {l.label}
+              </a>
+            )
+          )}
           <Button asChild size="sm" className="w-full">
             <a href="#cta" onClick={() => setOpen(false)}>Get Involved</a>
           </Button>
